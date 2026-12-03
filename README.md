@@ -1,7 +1,7 @@
-# Portuguese Bank Term-Deposit Marketing Campaign Analysis
+# Bank Term-Deposit Marketing Campaign Analysis
 
 ## Project Overview
-This project analyzes historical telephone marketing campaign records from a Portuguese banking institution to help the Campaign Manager evaluate past campaign performance, compare subscription rates across customer and contact groups, and identify data limitations before launching future campaigns.
+This project analyzes historical telephone marketing campaign records from banking institution to help the Campaign Manager evaluate past campaign performance, compare subscription rates across customer and contact groups, and identify data limitations before launching future campaigns.
 
 - **Dataset:** UCI Bank Marketing Dataset (`bank-additional-full.csv` — 41,188 records, 21 columns)
 - **Tools Used:** PostgreSQL, pgAdmin 4, SQL, Markdown, CSV
