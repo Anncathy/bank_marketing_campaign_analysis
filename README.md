@@ -15,9 +15,9 @@ This project analyzes historical telephone marketing campaign records from banki
 3. **Historical Context:** How does previous campaign history (`poutcome`, `pdays`) relate to current subscription outcomes?
 4. **Data Quality & Limitations:** What anomalies, placeholder codes, or structural limits exist in the dataset that affect business decisions?
 
----text
-
 ## Repository Structure
+
+```text
 
 bank-marketing-campaign-analysis/
 ├── source/
@@ -32,8 +32,7 @@ bank-marketing-campaign-analysis/
     ├── data_observations.md                     # Exploratory findings from GROUP BY queries
     ├── quality_review.md                        # Missing-value checks, regex validation, and field meanings
     └── data_quality_issue_log.csv               # Summary log of data quality findings and analyst decisions
-
----
+```
 
 ## Key Initial Findings & Data Hygiene Decisions
 - **Baseline Campaign Performance:** Out of **41,188** contact records, **4,640 (`11.27%`)** resulted in a subscription (`y = 'yes'`) and **36,548 (`88.73%`)** resulted in `no`.
